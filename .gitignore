@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+
+# Build outputs
+[Xx]64/
+[Ww]in32/
+[Dd]ebug/
+[Rr]elease/
+[Oo]ut/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.lib
+*.exp
+*.pch
